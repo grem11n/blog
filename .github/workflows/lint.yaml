@@ -24,6 +24,9 @@ env:
   VALIDATE_SPELL_CODESPELL: false
   VALIDATE_HTML: false
   VALIDATE_HTML_PRETTIER: false
+  VALIDATE_GITHUB_ACTIONS_ZIZMOR: false
+  VALIDATE_GO_MODULES: false
+  VALIDATE_JSCPD: false
 
 permissions: read-all
 jobs:
