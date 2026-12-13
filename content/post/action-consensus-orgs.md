@@ -11,6 +11,8 @@ cover:
 
 {{< figure src="/img/posts/action-consensus-orgs/charles-dellschau-work-example-10.jpg" alt="art by charles dellschau" caption="Charles Dellschau work example 10" >}}
 
+Also available [on Substack](https://catops.substack.com/p/action-driven-and-consensus-driven)
+
 This article does not pretend to be a piece of profound business wisdom. It is an insight I recently had that I want to share with you. Perhaps a similar idea was already published somewhere. If so, please let me know.
 
 Lacking a better term, I call it "action-driven vs. consensus-driven organizations." To be clear, this has nothing to do with the "[Bias for Action](https://www.aboutamazon.com/about-us/leadership-principles)" leadership principle or the amount of bureaucracy in an enterprise. Moreover, this division lies on a spectrum. Even in the most rigid environment, you probably do not need to write an RFC for each small refactoring. At the same time, even the most action-driven company won't appreciate you replacing the whole tech stack without telling anyone.
