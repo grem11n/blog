@@ -1,6 +1,6 @@
 ---
 title: "Action-driven and Consensus-driven Organizations"
-date: 2026-12-09
+date: 2026-12-13
 draft: false
 slug: "action-consensus-orgs"
 categories: ["Tech"]
