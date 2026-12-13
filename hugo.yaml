@@ -1,9 +1,13 @@
 ---
+module:
+  imports:
+    - path: github.com/adityatelange/hugo-PaperMod
+
 baseURL: "https://grem1.in"
 title: YR's Blog
 pagination:
   pagerSize: 5
-theme: papermod
+#theme: ["PaperMod"]
 
 enableInlineShortcodes: true
 enableRobotsTXT: true
@@ -15,7 +19,7 @@ enableEmoji: true
 
 minify:
   disableXML: true
-  # minifyOutput: true
+  #minifyOutput: true
 
 languages:
   en:
@@ -75,7 +79,7 @@ params:
 
   homeInfoParams:
     Title: "Sup! My name is Yura 👋"
-    Content: >
+    Content: |
       I'm an author of **[CatOps Telegram channel](https://t.me/catops)** and **[a Newsletter](https://catops.substack.com/)** about DevOps and other issues, but mostly DevOps.
 
       - Working as SRE focusing on different infrastructure projects. Mostly Kubernetes related.
