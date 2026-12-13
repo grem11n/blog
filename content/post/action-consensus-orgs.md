@@ -9,7 +9,7 @@ cover:
   image: /img/posts/action-consensus-orgs/charles-dellschau-work-example-10.jpg
 ---
 
-{{< figure src="/img/posts/action-consensus-orgs/charles-dellschau-work-example-10.jpg" alt="art by charles dellschau" >}}
+{{< figure src="/img/posts/action-consensus-orgs/charles-dellschau-work-example-10.jpg" alt="art by charles dellschau" caption="Charles Dellschau work example 10" >}}
 
 This article does not pretend to be a piece of profound business wisdom. It is an insight I recently had that I want to share with you. Perhaps a similar idea was already published somewhere. If so, please let me know.
 
